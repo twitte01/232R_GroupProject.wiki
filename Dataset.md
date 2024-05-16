@@ -1,11 +1,9 @@
-# Variables 
-
-## World Happiness Report Data
+# World Happiness Report Data
 
      Number of Variables: 15
      Number of Years: 10
 
-### Variables
+## Variables
 
 1. Country Name
 2. Regional Indicator
@@ -23,13 +21,13 @@
 14. Negative Affect
 15. Confidence In National Government
 
-## Individual Census Data
+# Individual Census Data
 
      Number of Variables: 35
      Number of Individuals: 10,000,426
      Number of Households: 1,394,624
 
-### Variables
+## Variables
 
 * Year
 * SAMPLE (IPUMS sample identifier)
@@ -67,13 +65,13 @@
 * INCINVST: (Interest, dividend, and rental income)
 * POVERTY: (Poverty status)
 
-## Household Census Data
+# Household Census Data
 
      Number of Variables: 31
      Number of Individuals: 1,0002,255
      Number of Households: 1,416,026
 
-### Variables
+## Variables
 
 * YEAR
 * SAMPLE: (IPUMS sample identifier)

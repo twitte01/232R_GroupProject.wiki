@@ -26,6 +26,7 @@
      Number of Variables: 35
      Number of Individuals: 10,000,426
      Number of Households: 1,394,624
+        Note: The data includes multiple years of data for the same household and numerous people within the same household. 
 
 ## Variables
 
@@ -70,6 +71,7 @@
      Number of Variables: 31
      Number of Individuals: 1,0002,255
      Number of Households: 1,416,026
+         Note: The data includes multiple years of data for the same household and numerous people within the same household.
 
 ## Variables
 
